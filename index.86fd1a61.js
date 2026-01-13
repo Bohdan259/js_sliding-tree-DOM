@@ -1,0 +1,2 @@
+document.addEventListener("DOMContentLoaded",function(){var e=document.querySelector(".tree");e&&(e.querySelectorAll("li").forEach(function(e){var t=e.firstChild;if(3===t.nodeType){var n=document.createElement("span");n.textContent=t.textContent.trim(),e.prepend(n),t.remove()}}),e.addEventListener("click",function(e){if("SPAN"===e.target.tagName){var t=e.target.parentElement.querySelector("ul");t&&(t.hidden=!t.hidden)}}))});
+//# sourceMappingURL=index.86fd1a61.js.map
